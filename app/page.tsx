@@ -57,22 +57,34 @@ const musicTrack = {
 const galleryPhotos: PhotoItem[] = [
   {
     id: 'photo-1',
-    title: 'foto1.webp',
-    src: '/assets/foto1.webp',
+    title: 'Photo 1.jpg',
+    src: '/assets/photo-1.jpg',
     caption: 'Momen pertama yang paling wajib diingat.'
   },
   {
     id: 'photo-2',
-    title: 'foto2.webp',
-    src: '/assets/foto2.webp',
-    caption: 'Potongan kecil yang bikin cerita terasa utuh.'
+    title: 'Photo 2.JPG',
+    src: '/assets/photo-2.JPG',
+    caption: 'Apakah kamu mengigat ini foto dengan siapa?'
   },
   {
     id: 'photo-3',
-    title: 'foto3.webp',
-    src: '/assets/foto3.webp',
-    caption: 'Sisa ruang buat memori yang paling kamu pilih.'
-  }
+    title: 'Photo 3.JPG',
+    src: '/assets/photo-3.JPG',
+    caption: 'Setiap berkeliling sekolah, aku selalu ditawari danus oleh orang ini. Aku gak pernah nolak, karena aku tahu kamu pasti senang kalau aku makan kripset itu. pernah nolak si, tapi sesekali kwkw, KRIPSET KEUDU MANTAP'
+  },
+  {
+    id: 'photo-4',
+    title: 'Fiona Grad 1.JPG',
+    src: '/assets/fiona_grad_1.png',
+    caption: 'ini gambar yang belum selesai aku bikin, tapi gambar ini serupa dengan senyuman yang kamu kasih waktu aku bilang aku mau bikin kejutan ini buat kamu. senyuman yang bikin aku yakin kalau kamu pasti bakal suka sama kejutan ini, dan senyuman yang bikin aku pengen cepet-cepet ngasih kejutan ini ke kamu.'
+  },
+  {
+    id: 'photo-5',
+    title: 'Fiona Grad 2.JPG',
+    src: '/assets/fiona_grad_2.png',
+    caption: 'mungkin coretan tanganku tak seindah fotomu, tapi aku harap kamu bisa ngerasain usaha dan perhatianku lewat gambar ini.'
+  },
 ];
 
 const desktopIcons = [
